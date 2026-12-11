@@ -1,4 +1,485 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "0xFUN 2026",
+          "path": "competitions/0xfun/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-001",
+                  "name": "Back_in_the_90_s",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/001-back-in-the-90-s",
+                  "slug": "001-back-in-the-90-s"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-002",
+                  "name": "BitStorm",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/002-bitstorm",
+                  "slug": "002-bitstorm"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-003",
+                  "name": "Delicious_Looking_Problem",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/003-delicious-looking-problem",
+                  "slug": "003-delicious-looking-problem"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-004",
+                  "name": "Hawk_IH4DI",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/004-hawk-ih4di",
+                  "slug": "004-hawk-ih4di"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-005",
+                  "name": "Hawk_II",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/005-hawk-ii",
+                  "slug": "005-hawk-ii"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-006",
+                  "name": "Leonine_Misbegotten",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/006-leonine-misbegotten",
+                  "slug": "006-leonine-misbegotten"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-007",
+                  "name": "MeOwl_ECC",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/007-meowl-ecc",
+                  "slug": "007-meowl-ecc"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-008",
+                  "name": "Music",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/008-music",
+                  "slug": "008-music"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-009",
+                  "name": "Oracle",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/009-oracle",
+                  "slug": "009-oracle"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-010",
+                  "name": "The_Fortune_Teller",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/010-the-fortune-teller",
+                  "slug": "010-the-fortune-teller"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-011",
+                  "name": "The_Roulette_Conspiracy",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/011-the-roulette-conspiracy",
+                  "slug": "011-the-roulette-conspiracy"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-012",
+                  "name": "The_Slot_Whisperer",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/012-the-slot-whisperer",
+                  "slug": "012-the-slot-whisperer"
+                },
+                {
+                  "category": "crypto",
+                  "id": "0xfun-2026-main-crypto-013",
+                  "name": "baby_HAWK",
+                  "path": "competitions/0xfun/2026/rounds/main/crypto/013-baby-hawk",
+                  "slug": "013-baby-hawk"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-001",
+                  "name": "Bard",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/001-bard",
+                  "slug": "001-bard"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-002",
+                  "name": "DTMF",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/002-dtmf",
+                  "slug": "002-dtmf"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-003",
+                  "name": "Ghost",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/003-ghost",
+                  "slug": "003-ghost"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-004",
+                  "name": "Lines_of_Contact",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/004-lines-of-contact",
+                  "slug": "004-lines-of-contact"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-005",
+                  "name": "Melodie",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/005-melodie",
+                  "slug": "005-melodie"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-006",
+                  "name": "Nothing_Expected",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/006-nothing-expected",
+                  "slug": "006-nothing-expected"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-007",
+                  "name": "Pixel_Rehab",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/007-pixel-rehab",
+                  "slug": "007-pixel-rehab"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-008",
+                  "name": "PrintedParts",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/008-printedparts",
+                  "slug": "008-printedparts"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-009",
+                  "name": "TLSB",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/009-tlsb",
+                  "slug": "009-tlsb"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-010",
+                  "name": "Tesla",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/010-tesla",
+                  "slug": "010-tesla"
+                },
+                {
+                  "category": "forensics",
+                  "id": "0xfun-2026-main-forensics-011",
+                  "name": "kd",
+                  "path": "competitions/0xfun/2026/rounds/main/forensics/011-kd",
+                  "slug": "011-kd"
+                },
+                {
+                  "category": "hardware",
+                  "id": "0xfun-2026-main-hardware-001",
+                  "name": "Analog_Nostalgia",
+                  "path": "competitions/0xfun/2026/rounds/main/hardware/001-analog-nostalgia",
+                  "slug": "001-analog-nostalgia"
+                },
+                {
+                  "category": "hardware",
+                  "id": "0xfun-2026-main-hardware-002",
+                  "name": "Digital_Transition",
+                  "path": "competitions/0xfun/2026/rounds/main/hardware/002-digital-transition",
+                  "slug": "002-digital-transition"
+                },
+                {
+                  "category": "hardware",
+                  "id": "0xfun-2026-main-hardware-003",
+                  "name": "Packet_Stream",
+                  "path": "competitions/0xfun/2026/rounds/main/hardware/003-packet-stream",
+                  "slug": "003-packet-stream"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-001",
+                  "name": "Broken_Piece",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/001-broken-piece",
+                  "slug": "001-broken-piece"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-002",
+                  "name": "Deep_Fried_Data",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/002-deep-fried-data",
+                  "slug": "002-deep-fried-data"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-003",
+                  "name": "Dots",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/003-dots",
+                  "slug": "003-dots"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-004",
+                  "name": "Emojis",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/004-emojis",
+                  "slug": "004-emojis"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-005",
+                  "name": "Insanity_1",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/005-insanity-1",
+                  "slug": "005-insanity-1"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-006",
+                  "name": "Skyglyph_II_Blind_Drift",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/006-skyglyph-ii-blind-drift",
+                  "slug": "006-skyglyph-ii-blind-drift"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-007",
+                  "name": "Skyglyph_I_Guide_Star",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/007-skyglyph-i-guide-star",
+                  "slug": "007-skyglyph-i-guide-star"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-008",
+                  "name": "Spectrum",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/008-spectrum",
+                  "slug": "008-spectrum"
+                },
+                {
+                  "category": "misc",
+                  "id": "0xfun-2026-main-misc-009",
+                  "name": "UART",
+                  "path": "competitions/0xfun/2026/rounds/main/misc/009-uart",
+                  "slug": "009-uart"
+                },
+                {
+                  "category": "osint",
+                  "id": "0xfun-2026-main-osint-001",
+                  "name": "GeoSkill",
+                  "path": "competitions/0xfun/2026/rounds/main/osint/001-geoskill",
+                  "slug": "001-geoskill"
+                },
+                {
+                  "category": "osint",
+                  "id": "0xfun-2026-main-osint-002",
+                  "name": "Temptation._Stone._Silence.",
+                  "path": "competitions/0xfun/2026/rounds/main/osint/002-temptation-stone-silence",
+                  "slug": "002-temptation-stone-silence"
+                },
+                {
+                  "category": "osint",
+                  "id": "0xfun-2026-main-osint-003",
+                  "name": "Tragedy",
+                  "path": "competitions/0xfun/2026/rounds/main/osint/003-tragedy",
+                  "slug": "003-tragedy"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-001",
+                  "name": "67",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/001-67",
+                  "slug": "001-67"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-002",
+                  "name": "67_revenge",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/002-67-revenge",
+                  "slug": "002-67-revenge"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-003",
+                  "name": "Fridge",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/003-fridge",
+                  "slug": "003-fridge"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-004",
+                  "name": "Warden",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/004-warden",
+                  "slug": "004-warden"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-005",
+                  "name": "What_you_have",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/005-what-you-have",
+                  "slug": "005-what-you-have"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-006",
+                  "name": "bit_flips",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/006-bit-flips",
+                  "slug": "006-bit-flips"
+                },
+                {
+                  "category": "pwn",
+                  "id": "0xfun-2026-main-pwn-007",
+                  "name": "chaos",
+                  "path": "competitions/0xfun/2026/rounds/main/pwn/007-chaos",
+                  "slug": "007-chaos"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-001",
+                  "name": "Chip8_Emulator",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/001-chip8-emulator",
+                  "slug": "001-chip8-emulator"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-002",
+                  "name": "Guess_The_Seed",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/002-guess-the-seed",
+                  "slug": "002-guess-the-seed"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-003",
+                  "name": "Liminal",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/003-liminal",
+                  "slug": "003-liminal"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-004",
+                  "name": "Nanom_dinam_itee",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/004-nanom-dinam-itee",
+                  "slug": "004-nanom-dinam-itee"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-005",
+                  "name": "Pharaohs_Curse",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/005-pharaohs-curse",
+                  "slug": "005-pharaohs-curse"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-006",
+                  "name": "Unravel_Me",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/006-unravel-me",
+                  "slug": "006-unravel-me"
+                },
+                {
+                  "category": "rev",
+                  "id": "0xfun-2026-main-rev-007",
+                  "name": "pingpong",
+                  "path": "competitions/0xfun/2026/rounds/main/rev/007-pingpong",
+                  "slug": "007-pingpong"
+                },
+                {
+                  "category": "web",
+                  "id": "0xfun-2026-main-web-001",
+                  "name": "SkyPort_Ops",
+                  "path": "competitions/0xfun/2026/rounds/main/web/001-skyport-ops",
+                  "slug": "001-skyport-ops"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/0xfun/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "0xfun",
+      "name": "0xFUN",
+      "path": "competitions/0xfun"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "BlackhatMEA 2022",
+          "path": "competitions/blackhatmea/2022",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "blackhatmea-2022-qualification-crypto-001",
+                  "name": "NothingUpMySbox",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/crypto/001-nothingupmysbox",
+                  "slug": "001-nothingupmysbox"
+                },
+                {
+                  "category": "crypto",
+                  "id": "blackhatmea-2022-qualification-crypto-002",
+                  "name": "UrsaMinor",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/crypto/002-ursaminor",
+                  "slug": "002-ursaminor"
+                },
+                {
+                  "category": "pwn",
+                  "id": "blackhatmea-2022-qualification-pwn-001",
+                  "name": "RobotFactory",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/pwn/001-robotfactory",
+                  "slug": "001-robotfactory"
+                },
+                {
+                  "category": "pwn",
+                  "id": "blackhatmea-2022-qualification-pwn-002",
+                  "name": "SecretNote",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/pwn/002-secretnote",
+                  "slug": "002-secretnote"
+                },
+                {
+                  "category": "pwn",
+                  "id": "blackhatmea-2022-qualification-pwn-003",
+                  "name": "fno-stack-protector",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/pwn/003-fno-stack-protector",
+                  "slug": "003-fno-stack-protector"
+                },
+                {
+                  "category": "rev",
+                  "id": "blackhatmea-2022-qualification-rev-001",
+                  "name": "FinalGate",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/rev/001-finalgate",
+                  "slug": "001-finalgate"
+                },
+                {
+                  "category": "rev",
+                  "id": "blackhatmea-2022-qualification-rev-002",
+                  "name": "SelfReg",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/rev/002-selfreg",
+                  "slug": "002-selfreg"
+                },
+                {
+                  "category": "web",
+                  "id": "blackhatmea-2022-qualification-web-001",
+                  "name": "jimmys_blog",
+                  "path": "competitions/blackhatmea/2022/rounds/qualification/web/001-jimmys-blog",
+                  "slug": "001-jimmys-blog"
+                }
+              ],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifiers",
+              "path": "competitions/blackhatmea/2022/rounds/qualification"
+            }
+          ],
+          "year": 2022
+        }
+      ],
+      "id": "blackhatmea",
+      "name": "BlackhatMEA",
+      "path": "competitions/blackhatmea"
+    }
+  ],
   "schema_version": "1.0"
 }
