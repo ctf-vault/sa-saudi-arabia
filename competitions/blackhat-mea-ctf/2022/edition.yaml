@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: blackhat-mea-ctf-2022
+competition_id: blackhat-mea-ctf
+year: 2022
+name: BlackhatMEA 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-09-30'
+  end: '2022-10-01'
+statistics:
+  participant_count: 84
+  challenge_count: null
+references:
+- title: CTFtime event 1733
+  url: https://ctftime.org/event/1733/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BlackhatMEA/2022/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
